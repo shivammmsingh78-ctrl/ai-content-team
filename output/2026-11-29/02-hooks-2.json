@@ -3,12 +3,12 @@
     "title": "#04 THE SCALE SHOCK",
     "angle": "SHARE",
     "format": "short-video",
-    "score": 8,
+    "score": 9,
     "fid": 4,
     "trending": [
       "Launch HN: Versine (YC F26) – MCP to send and receive money",
-      "Show HN: Keeping faces and features consistent across 24 AI-driven comic pages",
-      "Show HN: KradleBench – Multi-agent AI evals in Minecraft"
+      "Show HN: Archive95, an independent archive of the early web",
+      "Tell HN: Don't use AI to write your comments or they'll get automatically killed"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Aapke phone mein Apollo 11 se 100,000 guna zyada computing power hai. Aur aap usse reels dekh rahe ho.",
     "Insaan ki poori recorded history Earth ki umar ka 0.000006% hai."
   ],
-  "best": 1,
+  "best": 2,
   "titles": [
     "#04 THE SCALE SHOCK"
   ],
-  "thumbnail": "Agar aap har second ek rupaya gino, ek crore gin"
+  "thumbnail": "Aapke phone mein Apollo 11 se 100,000 guna zyada"
 }
