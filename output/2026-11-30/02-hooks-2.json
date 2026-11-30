@@ -3,12 +3,12 @@
     "title": "#06 THE SEAMLESS LOOP",
     "angle": "WATCH TIME",
     "format": "short-video",
-    "score": 7,
+    "score": 9,
     "fid": 6,
     "trending": [
-      "Launch HN: Versine (YC F26) – MCP to send and receive money",
-      "Show HN: Archive95, an independent archive of the early web",
-      "Tell HN: Don't use AI to write your comments or they'll get automatically killed"
+      "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "Update on Google Account Suspensions"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Kuch girta hua, jo aakhir mein wapas apni jagah aa jaata hai.",
     "Ek transformation jo circular ho — A se B se wapas A."
   ],
-  "best": 2,
+  "best": 0,
   "titles": [
     "#06 THE SEAMLESS LOOP"
   ],
-  "thumbnail": "Kuch girta hua, jo aakhir mein wapas apni jagah "
+  "thumbnail": "Loop mein hook words nahi hote — visual hi hook "
 }
