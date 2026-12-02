@@ -3,12 +3,12 @@
     "title": "#05 THE REVERSE TRANSFORMATION",
     "angle": "HOOK",
     "format": "short-video",
-    "score": 10,
+    "score": 9,
     "fid": 5,
     "trending": [
-      "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "Ask HN: Who is hiring? (December 2026)",
-      "Claude is doctoring benchmarks against other models and openly admits it"
+      "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "Ask HN: Should kids today learn programming or jump to directing agents",
+      "Show HN: Pump Up – Build agentic workflows to grow your startup"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Log poochte hain kaise kiya. Theek hai, reverse mein dikhata hoon.",
     "Ye final result hai. Ab main aapko wo dikhaunga jo maine kisi ko nahi dikhaya."
   ],
-  "best": 0,
+  "best": 3,
   "titles": [
     "#05 THE REVERSE TRANSFORMATION"
   ],
-  "thumbnail": "Ye kamra 2 ghante pehle aisa tha. Haan."
+  "thumbnail": "Ye final result hai. Ab main aapko wo dikhaunga "
 }

@@ -3,12 +3,12 @@
     "title": "#06 THE SEAMLESS LOOP",
     "angle": "WATCH TIME",
     "format": "short-video",
-    "score": 9,
+    "score": 8,
     "fid": 6,
     "trending": [
-      "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "Ask HN: Who is hiring? (December 2026)",
-      "Claude is doctoring benchmarks against other models and openly admits it"
+      "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "Ask HN: Should kids today learn programming or jump to directing agents",
+      "Show HN: Pump Up – Build agentic workflows to grow your startup"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Kuch girta hua, jo aakhir mein wapas apni jagah aa jaata hai.",
     "Ek transformation jo circular ho — A se B se wapas A."
   ],
-  "best": 0,
+  "best": 3,
   "titles": [
     "#06 THE SEAMLESS LOOP"
   ],
-  "thumbnail": "Loop mein hook words nahi hote — visual hi hook "
+  "thumbnail": "Ek transformation jo circular ho — A se B se wap"
 }
