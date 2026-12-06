@@ -3,12 +3,12 @@
     "title": "#01 THE RECEIPT DROP",
     "angle": "SAVE",
     "format": "short-video",
-    "score": 6,
+    "score": 10,
     "fid": 1,
     "trending": [
-      "Pipedream Cybersecurity Incident",
-      "OpenAI hasn't proved P=BQP",
-      "Bitcoin addresses dating back to the Satoshi era have moved 4,750 BTC"
+      "Ask HN: Are PRs still the right way to review AI written code?",
+      "Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",
+      "Show HN: Tacit, silent speech headphones that work without calibration"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Main aapko wo dikhata hoon jo koi course bechne wala nahi dikhata — apna asli data.",
     "Isme se 3 cheezein kaam aayi. Baaki 11 waste thi. Dono dikha raha hoon."
   ],
-  "best": 2,
+  "best": 0,
   "titles": [
     "#01 THE RECEIPT DROP"
   ],
-  "thumbnail": "Main aapko wo dikhata hoon jo koi course bechne "
+  "thumbnail": "Ye mera bank statement hai. Ab main aapko batata"
 }
