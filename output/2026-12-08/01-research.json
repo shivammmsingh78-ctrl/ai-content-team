@@ -1,0 +1,85 @@
+{
+  "trends": [
+    {
+      "name": "user formats",
+      "why": "boss ke diye proven reel formats"
+    }
+  ],
+  "ideas": [
+    {
+      "title": "#06 THE SEAMLESS LOOP",
+      "angle": "WATCH TIME",
+      "format": "short-video",
+      "score": 10,
+      "fid": 6,
+      "trending": [
+        "Ten years ago I asked HN for help",
+        "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "Levent Alpöge claims proof of ABC Conjecture and more"
+      ]
+    },
+    {
+      "title": "#07 THE DEADPAN ABSURD",
+      "angle": "SHARE",
+      "format": "short-video",
+      "score": 9,
+      "fid": 7,
+      "trending": [
+        "Ten years ago I asked HN for help",
+        "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "Levent Alpöge claims proof of ABC Conjecture and more"
+      ]
+    },
+    {
+      "title": "#08 THE COMPLETE PROCESS",
+      "angle": "COMPLETION",
+      "format": "short-video",
+      "score": 8,
+      "fid": 8,
+      "trending": [
+        "Ten years ago I asked HN for help",
+        "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "Levent Alpöge claims proof of ABC Conjecture and more"
+      ]
+    },
+    {
+      "title": "#09 THE COMPLETE POV",
+      "angle": "IMMERSION",
+      "format": "short-video",
+      "score": 7,
+      "fid": 9,
+      "trending": [
+        "Ten years ago I asked HN for help",
+        "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "Levent Alpöge claims proof of ABC Conjecture and more"
+      ]
+    },
+    {
+      "title": "#10 THE 40-SECOND FILM",
+      "angle": "EMOTIONAL SHARE",
+      "format": "short-video",
+      "score": 6,
+      "fid": 10,
+      "trending": [
+        "Ten years ago I asked HN for help",
+        "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "Levent Alpöge claims proof of ABC Conjecture and more"
+      ]
+    },
+    {
+      "title": "#01 THE RECEIPT DROP",
+      "angle": "SAVE",
+      "format": "short-video",
+      "score": 5,
+      "fid": 1,
+      "trending": [
+        "Ten years ago I asked HN for help",
+        "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "Levent Alpöge claims proof of ABC Conjecture and more"
+      ]
+    }
+  ],
+  "niches": [
+    "AI tools for solo creators"
+  ]
+}
