@@ -3,12 +3,12 @@
     "title": "#05 THE REVERSE TRANSFORMATION",
     "angle": "HOOK",
     "format": "short-video",
-    "score": 6,
+    "score": 9,
     "fid": 5,
     "trending": [
-      "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "Audit of 100 Show HN apps: 36% have /llms.txt, only 23% enforce DMARC",
-      "Show HN: Tacit, silent speech headphones that work without calibration"
+      "Show HN: Ultra-wideband pt. 1 – how it works",
+      "I'm funding my open source CMS with $300K",
+      "Ask HN: Where Is the AI Productivity?"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Log poochte hain kaise kiya. Theek hai, reverse mein dikhata hoon.",
     "Ye final result hai. Ab main aapko wo dikhaunga jo maine kisi ko nahi dikhaya."
   ],
-  "best": 0,
+  "best": 3,
   "titles": [
     "#05 THE REVERSE TRANSFORMATION"
   ],
-  "thumbnail": "Ye kamra 2 ghante pehle aisa tha. Haan."
+  "thumbnail": "Ye final result hai. Ab main aapko wo dikhaunga "
 }
