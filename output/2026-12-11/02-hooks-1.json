@@ -3,12 +3,12 @@
     "title": "#07 THE DEADPAN ABSURD",
     "angle": "SHARE",
     "format": "short-video",
-    "score": 7,
+    "score": 10,
     "fid": 7,
     "trending": [
-      "Show HN: Ultra-wideband pt. 1 – how it works",
-      "I'm funding my open source CMS with $300K",
-      "Ask HN: Where Is the AI Productivity?"
+      "I have a bit better understanding now of one of the anti-AI stances",
+      "Ask HN: Technical Books for Learning AI?",
+      "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Camera react na kare — no zoom, no sound effect.",
     "Characters absurdity ko roz ki baat samjhein."
   ],
-  "best": 3,
+  "best": 2,
   "titles": [
     "#07 THE DEADPAN ABSURD"
   ],
-  "thumbnail": "Characters absurdity ko roz ki baat samjhein."
+  "thumbnail": "Camera react na kare — no zoom, no sound effect."
 }
