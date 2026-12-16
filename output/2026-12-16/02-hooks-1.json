@@ -3,12 +3,12 @@
     "title": "#01 THE RECEIPT DROP",
     "angle": "SAVE",
     "format": "short-video",
-    "score": 6,
+    "score": 10,
     "fid": 1,
     "trending": [
-      "OpenPilot 1.0",
-      "MacBook can see through its screen – codycollier on X",
-      "Trained continual learning model on laptop and approached GPT-2 Large on enwik-9"
+      "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "Rant HN: How are people okay/supportive of obviously vibe written slop?"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Main aapko wo dikhata hoon jo koi course bechne wala nahi dikhata — apna asli data.",
     "Isme se 3 cheezein kaam aayi. Baaki 11 waste thi. Dono dikha raha hoon."
   ],
-  "best": 2,
+  "best": 0,
   "titles": [
     "#01 THE RECEIPT DROP"
   ],
-  "thumbnail": "Main aapko wo dikhata hoon jo koi course bechne "
+  "thumbnail": "Ye mera bank statement hai. Ab main aapko batata"
 }

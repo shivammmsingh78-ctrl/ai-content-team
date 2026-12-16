@@ -1,0 +1,79 @@
+[
+  {
+    "source": "hn",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "points": 130,
+    "comments": 79,
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+  },
+  {
+    "source": "hn",
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "points": 83,
+    "comments": 45,
+    "url": "https://news.ycombinator.com/item?id=50891739"
+  },
+  {
+    "source": "hn",
+    "title": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
+    "points": 11,
+    "comments": 15,
+    "url": "https://news.ycombinator.com/item?id=50886253"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+    "points": 5,
+    "comments": 0,
+    "url": "https://github.com/pandra-io/pandra/"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: How do App Store and Google Play reviews compare for B2B apps?",
+    "points": 4,
+    "comments": 4,
+    "url": "https://news.ycombinator.com/item?id=50862829"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Stuck in \"Dev Info Update in Process\" with Apple for 6 Months",
+    "points": 3,
+    "comments": 0,
+    "url": "https://news.ycombinator.com/item?id=50914250"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3",
+    "points": 3,
+    "comments": 0,
+    "url": "https://apogee-sim.vercel.app/"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Half-Life 2 and Episodes running smooth on low-power ARM64 devices",
+    "points": 3,
+    "comments": 0,
+    "url": "https://dedicatedtosoftware.com/ports/half-life-2/"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
+    "points": 3,
+    "comments": 4,
+    "url": "https://earthskip.com/?place=starbase&trace=hn"
+  },
+  {
+    "source": "hn",
+    "title": "Civil Society Groups Urge UK to Protect Transparency into Upcoming \"British FBI\"",
+    "points": 3,
+    "comments": 1,
+    "url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+    "points": 3,
+    "comments": 0,
+    "url": "https://github.com/partite-ai/mesh"
+  }
+]
