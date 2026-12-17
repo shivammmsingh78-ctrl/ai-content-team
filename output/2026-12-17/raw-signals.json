@@ -1,13 +1,6 @@
 [
   {
     "source": "hn",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "points": 130,
-    "comments": 79,
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
-  },
-  {
-    "source": "hn",
     "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
     "points": 83,
     "comments": 45,
@@ -29,6 +22,13 @@
   },
   {
     "source": "hn",
+    "title": "Ask HN: Stuck in \"Dev Info Update in Process\" with Apple for 6 Months",
+    "points": 4,
+    "comments": 1,
+    "url": "https://news.ycombinator.com/item?id=50914250"
+  },
+  {
+    "source": "hn",
     "title": "Ask HN: How do App Store and Google Play reviews compare for B2B apps?",
     "points": 4,
     "comments": 4,
@@ -36,10 +36,10 @@
   },
   {
     "source": "hn",
-    "title": "Ask HN: Stuck in \"Dev Info Update in Process\" with Apple for 6 Months",
-    "points": 3,
-    "comments": 0,
-    "url": "https://news.ycombinator.com/item?id=50914250"
+    "title": "Show HN: Mist – faster than Basalt, smarter than Jev (strings attached)",
+    "points": 4,
+    "comments": 1,
+    "url": "https://github.com/intentee/mist"
   },
   {
     "source": "hn",
@@ -75,5 +75,19 @@
     "points": 3,
     "comments": 0,
     "url": "https://github.com/partite-ai/mesh"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Deployz – Deploy your SaaS in your customers' AWS accounts",
+    "points": 3,
+    "comments": 0,
+    "url": "https://deployz.dev/"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Is all AI work \"slop\"? Is solving mathematics conjectures \"slop\"?",
+    "points": 3,
+    "comments": 7,
+    "url": "https://news.ycombinator.com/item?id=50930676"
   }
 ]

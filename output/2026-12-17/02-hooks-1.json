@@ -3,12 +3,12 @@
     "title": "#03 THE MYTH KILL",
     "angle": "BOOKMARK",
     "format": "short-video",
-    "score": 8,
+    "score": 10,
     "fid": 3,
     "trending": [
-      "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "Rant HN: How are people okay/supportive of obviously vibe written slop?"
+      "Rant HN: How are people okay/supportive of obviously vibe written slop?",
+      "Show HN: Pandra – Declarative, portable, and reproducible AI agents"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "8 glass paani. Kahan se aaya ye number? Kisi ne check hi nahi kiya.",
     "Multitasking exist hi nahi karti. Ye scientifically proven hai aur phir bhi har JD mein likha hota hai."
   ],
-  "best": 0,
+  "best": 2,
   "titles": [
     "#03 THE MYTH KILL"
   ],
-  "thumbnail": "Subah 5 baje utho — ye advice aapke liye nahi ha"
+  "thumbnail": "8 glass paani. Kahan se aaya ye number? Kisi ne "
 }
