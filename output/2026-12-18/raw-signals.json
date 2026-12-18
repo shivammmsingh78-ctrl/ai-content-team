@@ -1,0 +1,100 @@
+[
+  {
+    "source": "hn",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "points": 10,
+    "comments": 0,
+    "url": "https://github.com/web-casa/divemakeup"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+    "points": 5,
+    "comments": 1,
+    "url": "https://flaremail.app/"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: FusionAuth Experimental Agent Sandbox",
+    "points": 4,
+    "comments": 0,
+    "url": "https://free-tier-control-plane-production.up.railway.app/"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Is Cloudflare Broken?",
+    "points": 4,
+    "comments": 7,
+    "url": "https://news.ycombinator.com/item?id=50943361"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: A better open-source alternative of Readwise",
+    "points": 4,
+    "comments": 0,
+    "url": "https://heycurio.app"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+    "points": 3,
+    "comments": 0,
+    "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+    "points": 3,
+    "comments": 0,
+    "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: A zoomable map of 6,291 music genres, built on Every Noise at Once data",
+    "points": 3,
+    "comments": 0,
+    "url": "https://skyofsound.com/"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Why do fantasy novels look the same?",
+    "points": 3,
+    "comments": 0,
+    "url": "https://www.amazon.com.au/Ration-Even-hunger-needs-permission/dp/B0HW8QB6RQ/"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: How did you get your first 10 customers and how long did it take?",
+    "points": 3,
+    "comments": 2,
+    "url": "https://news.ycombinator.com/item?id=50944201"
+  },
+  {
+    "source": "hn",
+    "title": "Eric Raymond on Using AI in Open Source Projects",
+    "points": 3,
+    "comments": 1,
+    "url": "https://twitter.com/esrtweet/status/2133715280073244967"
+  },
+  {
+    "source": "hn",
+    "title": "A free, open-source CV builder that runs in the browser",
+    "points": 3,
+    "comments": 0,
+    "url": "https://github.com/s1mpLyy/cv-builder"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Humanoit – Open-source 3D character editor in the browser",
+    "points": 3,
+    "comments": 0,
+    "url": "https://github.com/azakhary/humanoit"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: SedimentDB – A document database for browser 991x faster than IndexedDB",
+    "points": 3,
+    "comments": 0,
+    "url": "https://github.com/Linefold/sedimentdb"
+  }
+]

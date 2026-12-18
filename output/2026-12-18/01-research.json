@@ -1,0 +1,85 @@
+{
+  "trends": [
+    {
+      "name": "user formats",
+      "why": "boss ke diye proven reel formats"
+    }
+  ],
+  "ideas": [
+    {
+      "title": "#04 THE SCALE SHOCK",
+      "angle": "SHARE",
+      "format": "short-video",
+      "score": 10,
+      "fid": 4,
+      "trending": [
+        "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "Show HN: FusionAuth Experimental Agent Sandbox"
+      ]
+    },
+    {
+      "title": "#05 THE REVERSE TRANSFORMATION",
+      "angle": "HOOK",
+      "format": "short-video",
+      "score": 9,
+      "fid": 5,
+      "trending": [
+        "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "Show HN: FusionAuth Experimental Agent Sandbox"
+      ]
+    },
+    {
+      "title": "#06 THE SEAMLESS LOOP",
+      "angle": "WATCH TIME",
+      "format": "short-video",
+      "score": 8,
+      "fid": 6,
+      "trending": [
+        "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "Show HN: FusionAuth Experimental Agent Sandbox"
+      ]
+    },
+    {
+      "title": "#07 THE DEADPAN ABSURD",
+      "angle": "SHARE",
+      "format": "short-video",
+      "score": 7,
+      "fid": 7,
+      "trending": [
+        "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "Show HN: FusionAuth Experimental Agent Sandbox"
+      ]
+    },
+    {
+      "title": "#08 THE COMPLETE PROCESS",
+      "angle": "COMPLETION",
+      "format": "short-video",
+      "score": 6,
+      "fid": 8,
+      "trending": [
+        "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "Show HN: FusionAuth Experimental Agent Sandbox"
+      ]
+    },
+    {
+      "title": "#09 THE COMPLETE POV",
+      "angle": "IMMERSION",
+      "format": "short-video",
+      "score": 5,
+      "fid": 9,
+      "trending": [
+        "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+        "Show HN: FusionAuth Experimental Agent Sandbox"
+      ]
+    }
+  ],
+  "niches": [
+    "AI tools for solo creators"
+  ]
+}

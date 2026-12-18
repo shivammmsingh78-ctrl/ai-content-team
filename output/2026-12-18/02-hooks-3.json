@@ -3,12 +3,12 @@
     "title": "#06 THE SEAMLESS LOOP",
     "angle": "WATCH TIME",
     "format": "short-video",
-    "score": 7,
+    "score": 8,
     "fid": 6,
     "trending": [
-      "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "Rant HN: How are people okay/supportive of obviously vibe written slop?",
-      "Show HN: Pandra – Declarative, portable, and reproducible AI agents"
+      "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+      "Show HN: FusionAuth Experimental Agent Sandbox"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Kuch girta hua, jo aakhir mein wapas apni jagah aa jaata hai.",
     "Ek transformation jo circular ho — A se B se wapas A."
   ],
-  "best": 2,
+  "best": 3,
   "titles": [
     "#06 THE SEAMLESS LOOP"
   ],
-  "thumbnail": "Kuch girta hua, jo aakhir mein wapas apni jagah "
+  "thumbnail": "Ek transformation jo circular ho — A se B se wap"
 }
