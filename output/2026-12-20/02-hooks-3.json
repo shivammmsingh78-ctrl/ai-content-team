@@ -3,12 +3,12 @@
     "title": "#07 THE DEADPAN ABSURD",
     "angle": "SHARE",
     "format": "short-video",
-    "score": 7,
+    "score": 8,
     "fid": 7,
     "trending": [
-      "Ask HN: How can one help improve open models?",
-      "Ask HN: How can one help improve open models?",
-      "Show HN: Assert – A new way to review software"
+      "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "It's Time to Declaude"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Camera react na kare — no zoom, no sound effect.",
     "Characters absurdity ko roz ki baat samjhein."
   ],
-  "best": 3,
+  "best": 0,
   "titles": [
     "#07 THE DEADPAN ABSURD"
   ],
-  "thumbnail": "Characters absurdity ko roz ki baat samjhein."
+  "thumbnail": "Koi verbal hook nahi — visual absurdity hi hook "
 }
