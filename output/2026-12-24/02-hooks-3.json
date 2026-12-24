@@ -3,12 +3,12 @@
     "title": "#05 THE REVERSE TRANSFORMATION",
     "angle": "HOOK",
     "format": "short-video",
-    "score": 7,
+    "score": 8,
     "fid": 5,
     "trending": [
       "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "Show HN: Kitbash-UI, UI component library for your software dev factories",
-      "Show HN: Kitbash-UI, UI component library for your software dev factories"
+      "Ask HN: How did you promote your (side-)projects in 2026?",
+      "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Log poochte hain kaise kiya. Theek hai, reverse mein dikhata hoon.",
     "Ye final result hai. Ab main aapko wo dikhaunga jo maine kisi ko nahi dikhaya."
   ],
-  "best": 1,
+  "best": 2,
   "titles": [
     "#05 THE REVERSE TRANSFORMATION"
   ],
-  "thumbnail": "800 rupaye. Poora kharcha. Ab dikhata hoon pehle"
+  "thumbnail": "Log poochte hain kaise kiya. Theek hai, reverse "
 }

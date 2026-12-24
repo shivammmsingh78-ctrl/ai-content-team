@@ -3,12 +3,12 @@
     "title": "#04 THE SCALE SHOCK",
     "angle": "SHARE",
     "format": "short-video",
-    "score": 8,
+    "score": 9,
     "fid": 4,
     "trending": [
       "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "Show HN: Kitbash-UI, UI component library for your software dev factories",
-      "Show HN: Kitbash-UI, UI component library for your software dev factories"
+      "Ask HN: How did you promote your (side-)projects in 2026?",
+      "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Aapke phone mein Apollo 11 se 100,000 guna zyada computing power hai. Aur aap usse reels dekh rahe ho.",
     "Insaan ki poori recorded history Earth ki umar ka 0.000006% hai."
   ],
-  "best": 1,
+  "best": 2,
   "titles": [
     "#04 THE SCALE SHOCK"
   ],
-  "thumbnail": "Agar aap har second ek rupaya gino, ek crore gin"
+  "thumbnail": "Aapke phone mein Apollo 11 se 100,000 guna zyada"
 }
