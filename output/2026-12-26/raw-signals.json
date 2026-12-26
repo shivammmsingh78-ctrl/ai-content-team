@@ -1,0 +1,107 @@
+[
+  {
+    "source": "hn",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "points": 315,
+    "comments": 194,
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+  },
+  {
+    "source": "hn",
+    "title": "/visualize (open-source skill to visualize anything)",
+    "points": 79,
+    "comments": 12,
+    "url": "https://aaryan1524.github.io/Visualize/"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "points": 56,
+    "comments": 49,
+    "url": "https://github.com/ErikHellman/kiri/"
+  },
+  {
+    "source": "hn",
+    "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
+    "points": 31,
+    "comments": 9,
+    "url": "https://twitter.com/elonmusk/status/2136508265571721228"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+    "points": 10,
+    "comments": 13,
+    "url": "https://news.ycombinator.com/item?id=51055389"
+  },
+  {
+    "source": "hn",
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "points": 10,
+    "comments": 4,
+    "url": "https://news.ycombinator.com/item?id=51052163"
+  },
+  {
+    "source": "hn",
+    "title": "HTTPS: //www.springer.com/ has been down for two days now",
+    "points": 9,
+    "comments": 5,
+    "url": "http://status.springer.com/"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Do you believe Anthropic is honoring opt-outs?",
+    "points": 8,
+    "comments": 1,
+    "url": "https://news.ycombinator.com/item?id=51057123"
+  },
+  {
+    "source": "hn",
+    "title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
+    "points": 5,
+    "comments": 1,
+    "url": "https://news.ycombinator.com/item?id=51057259"
+  },
+  {
+    "source": "hn",
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "points": 4,
+    "comments": 0,
+    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+    "points": 3,
+    "comments": 0,
+    "url": "https://github.com/frizzoot/Scuro"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+    "points": 3,
+    "comments": 0,
+    "url": "https://github.com/frizzoot/Scuro"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+    "points": 3,
+    "comments": 0,
+    "url": "https://github.com/frizzoot/Scuro"
+  },
+  {
+    "source": "hn",
+    "title": "Show HN: Boardroom – carrom, chess, checkers and backgammon in the browser",
+    "points": 3,
+    "comments": 0,
+    "url": "https://boardroomplay.com/"
+  },
+  {
+    "source": "hn",
+    "title": "One weird trick to start services like Postgres faster on GitHub Actions",
+    "points": 3,
+    "comments": 0,
+    "url": "https://island94.org/2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions"
+  }
+]
