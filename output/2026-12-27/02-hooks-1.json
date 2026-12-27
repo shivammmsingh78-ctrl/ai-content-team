@@ -3,12 +3,12 @@
     "title": "#06 THE SEAMLESS LOOP",
     "angle": "WATCH TIME",
     "format": "short-video",
-    "score": 9,
+    "score": 10,
     "fid": 6,
     "trending": [
-      "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "/visualize (open-source skill to visualize anything)",
-      "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview"
+      "OSAI Defense: AI You Control, Not AI That Controls You",
+      "Ask HN: Is your 3D printer worth the time and money?",
+      "Ask HN: What skills do you want to develop or improve in 2027?"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Kuch girta hua, jo aakhir mein wapas apni jagah aa jaata hai.",
     "Ek transformation jo circular ho — A se B se wapas A."
   ],
-  "best": 0,
+  "best": 1,
   "titles": [
     "#06 THE SEAMLESS LOOP"
   ],
-  "thumbnail": "Loop mein hook words nahi hote — visual hi hook "
+  "thumbnail": "Ek object mid-motion mein — camera already move "
 }
