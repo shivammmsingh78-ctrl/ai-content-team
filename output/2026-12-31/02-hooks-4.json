@@ -3,12 +3,12 @@
     "title": "#07 THE DEADPAN ABSURD",
     "angle": "SHARE",
     "format": "short-video",
-    "score": 6,
+    "score": 7,
     "fid": 7,
     "trending": [
-      "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "US launches strike on Cuba, Trump says"
+      "Show HN: I built my ideal keyboard",
+      "Show HN: Me Hungry! a little physics merge game",
+      "Show HN: Me Hungry! a little physics merge game"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Camera react na kare — no zoom, no sound effect.",
     "Characters absurdity ko roz ki baat samjhein."
   ],
-  "best": 2,
+  "best": 3,
   "titles": [
     "#07 THE DEADPAN ABSURD"
   ],
-  "thumbnail": "Camera react na kare — no zoom, no sound effect."
+  "thumbnail": "Characters absurdity ko roz ki baat samjhein."
 }

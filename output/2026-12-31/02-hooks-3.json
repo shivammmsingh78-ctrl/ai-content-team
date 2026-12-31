@@ -3,12 +3,12 @@
     "title": "#06 THE SEAMLESS LOOP",
     "angle": "WATCH TIME",
     "format": "short-video",
-    "score": 7,
+    "score": 8,
     "fid": 6,
     "trending": [
-      "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "US launches strike on Cuba, Trump says"
+      "Show HN: I built my ideal keyboard",
+      "Show HN: Me Hungry! a little physics merge game",
+      "Show HN: Me Hungry! a little physics merge game"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Kuch girta hua, jo aakhir mein wapas apni jagah aa jaata hai.",
     "Ek transformation jo circular ho — A se B se wapas A."
   ],
-  "best": 2,
+  "best": 3,
   "titles": [
     "#06 THE SEAMLESS LOOP"
   ],
-  "thumbnail": "Kuch girta hua, jo aakhir mein wapas apni jagah "
+  "thumbnail": "Ek transformation jo circular ho — A se B se wap"
 }
