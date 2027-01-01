@@ -3,12 +3,12 @@
     "title": "#06 THE SEAMLESS LOOP",
     "angle": "WATCH TIME",
     "format": "short-video",
-    "score": 8,
+    "score": 6,
     "fid": 6,
     "trending": [
-      "Show HN: I built my ideal keyboard",
-      "Show HN: Me Hungry! a little physics merge game",
-      "Show HN: Me Hungry! a little physics merge game"
+      "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube"
     ]
   },
   "hooks": [
@@ -17,9 +17,9 @@
     "Kuch girta hua, jo aakhir mein wapas apni jagah aa jaata hai.",
     "Ek transformation jo circular ho — A se B se wapas A."
   ],
-  "best": 3,
+  "best": 1,
   "titles": [
     "#06 THE SEAMLESS LOOP"
   ],
-  "thumbnail": "Ek transformation jo circular ho — A se B se wap"
+  "thumbnail": "Ek object mid-motion mein — camera already move "
 }
